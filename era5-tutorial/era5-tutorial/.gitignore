@@ -1,0 +1,14 @@
+# downloaded climate data (large, can be re-downloaded)
+data/*.nc
+data/*.grib
+data/*.zip
+!data/.gitkeep
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# never commit credentials
+.cdsapirc

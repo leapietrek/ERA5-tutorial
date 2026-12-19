@@ -1,0 +1,6 @@
+cdsapi>=0.7.4
+xarray
+netcdf4
+numpy
+matplotlib
+jupyterlab
